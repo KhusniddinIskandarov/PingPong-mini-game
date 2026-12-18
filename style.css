@@ -39,8 +39,11 @@ body {
 }
 
 .mySelect {
-    width: 5rem;
+    width: 5.5rem;
     margin: auto;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
 }
 
 #reset {
